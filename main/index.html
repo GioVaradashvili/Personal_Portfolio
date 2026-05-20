@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/images/Icon.png">
+    <title>Bat-Computer // Gotham DARK_KNIGHT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bat-overlay" id="bat-overlay"></div>
+
+    <canvas id="gotham-canvas"></canvas>
+
+    <div class="bat-signal-bg">🦇</div>
+
+    <header>
+        <div class="terminal-status">
+            <div class="blink-dot"></div>
+            <span>BAT_COMPUTER // CODENAME: DARK_KNIGHT</span>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-item active" onclick="switchView('home', event)">Batcave</a></li>
+                <li><a href="#" class="nav-item" onclick="switchView('about', event)">Intel</a></li>
+                <li><a href="#" class="nav-item" onclick="switchView('projects', event)">Arsenal</a></li>
+                <li><a href="#" class="nav-item" onclick="switchView('gallery', event)">Files</a></li>
+                <li><a href="#" class="nav-item" onclick="switchView('contact', event)">Comms</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <section id="home" class="app-view active-view">
+            <div class="cyber-panel">
+                <div class="tech-corner-tl"></div><div class="tech-corner-br"></div>
+                <div class="panel-id">// GOTHAM_MAIN_FRAME</div>
+                <h1 class="glitch-title">WAYNE_TECH_PORTFOLIO</h1>
+                <p class="hero-text">
+                    Welcome to the Dark Knight's VARADA portfolio. I am a Software Developer, 
+                    I am also a Graphic Designer and Data Analyst. 
+                    Go to other pages and see my achievements.
+                </p>
+            </div>
+
+            <div class="home-grid">
+                <div class="home-left-column">
+                    <div class="cyber-panel no-margin">
+                        <div class="tech-corner-tl"></div><div class="tech-corner-br"></div>
+                        <div class="panel-id">// BAT_COMPUTER_LOGS</div>
+                        <div class="log-terminal" id="log-screen">
+                            &gt; Decrypting Wayne Enterprises database...<br>
+                            &gt; Firewall status: SECURE [LEVEL 10]<br>
+                            &gt; Satellite uplink established via Batwing.<br>
+                        </div>
+                    </div>
+
+                    <div class="cyber-panel no-margin">
+                        <div class="tech-corner-tl"></div><div class="tech-corner-br"></div>
+                        <div class="panel-id">// ACTIVE_DIRECTIVES_GOTHAM</div>
+                        <h3 class="section-subtitle">[Personal qualities]</h3>
+                        <ul class="directives-list">
+                            <li>⚡ • Fighting for the goal.</li>
+                            <li>⚡ • 200⭐Total on GitHub.</li>
+                            <li>⚡ • Excel chart and spreadsheet creator.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="cyber-panel">
+                    <div class="tech-corner-tl"></div><div class="tech-corner-br"></div>
+                    <div class="panel-id">// SYSTEM_DIAGNOSTICS</div>
+                    <h3 class="section-subtitle">SECURE_METRICS</h3>
+                    
+                    <div class="metric-box"><span>CODENAME:</span><span class="gold-text">DARK_KNIGHT</span></div>
+                    <div class="metric-box"><span>STATUS:</span><span class="status-online">VIGILANT</span></div>
+                    <div class="metric-box"><span>BATCAVE_NET:</span><span>ONLINE</span></div>
+                    <div class="metric-box"><span>PING:</span><span class="gold-text">4ms</span></div>
+                    <div class="metric-box"><span>ACHIEVEMENTS:</span><span class="star-text">STARSTRUCK // GALAXY_BRAIN</span></div>
+                    <div class="metric-box"><span>LOCATION:</span><span>GOTHAM_CITY</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="app-view">
+            <div class="cyber-panel">
+                <div class="tech-corner-tl"></div><div class="tech-corner-br"></div>
+                <div class="panel-id">// CLASSIFIED_DOSSIER</div>
+                <h2 class="glitch-title">IDENTITY_LOG</h2>
+                <p class="about-text">
+                I am a Software Developer with three years of experience. I studied at a goal-oriented academy. 
+                I have 1 year of experience in Excel. I create custom websites and also logos or banners. 
+                For a personal interview, please contact me at giorgivaradashvili186@gmail.com
+                </p>
+
+                <h3>[// TECH_CAPABILITIES]</h3>
+                <div class="skills-container">
+                    <div class="skill-row"><div class="skill-info"><span>TACTICAL_HTML5</span><span>95%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%;"></div></div></div>
+                    <div class="skill-row"><div class="skill-info"><span>ARMORED_CSS3</span><span>90%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div></div>
+                    <div class="skill-row"><div class="skill-info"><span>LOGIC_JAVASCRIPT</span><span>85%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div></div>
+                    <div class="skill-row"><div class="skill-info"><span>ACADEMY_MENTORSHIP</span><span>95%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%;"></div></div></div>
+                    <div class="skill-row"><div class="skill-info"><span>ACADEMY_EXCEL</span><span>99%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 99%;"></div></div></div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="app-view">
+            <div class="cyber-panel transparent-panel">
+                <h2 class="glitch-title" style="margin-bottom: 2rem;">[// DEPLOYED_ARSENAL]</h2>
+                <div class="grid" id="bat-projects-container"></div>
+            </div>
+        </section>
+
+        <section id="gallery" class="app-view">
+            <div class="cyber-panel">
+                <div class="tech-corner-tl"></div><div class="tech-corner-br"></div>
+                <div class="panel-id">// ENCRYPTED_GOTHAM_ARCHIVES</div>
+                <h2 class="glitch-title">CRIME_FILES_GALLERY</h2>
+                <div class="gallery-grid" id="bat-gallery-container"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="app-view">
+            <div class="cyber-panel">
+                <div class="tech-corner-tl"></div><div class="tech-corner-br"></div>
+                <div class="panel-id">// SECURE_BAT_SIGNAL_LINK</div>
+                <h2 class="glitch-title">TRANSMIT_SIGNAL</h2>
+                
+                <form class="contact-form" id="signal-form">
+                    <div class="form-group">
+                        <label>SENDER_ID //</label>
+                        <input type="text" class="cyber-input" placeholder="Enter your name: " required>
+                    </div>
+                    <div class="form-group">
+                        <label>ENCRYPTED_EMAIL //</label>
+                        <input type="email" class="cyber-input" placeholder="name@gotham.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>MESSAGE_DATA //</label>
+                        <textarea class="cyber-input" rows="5" placeholder="Write hidden message..." required></textarea>
+                    </div>
+                    <button type="submit" class="cyber-btn">ACTIVATE_BAT_SIGNAL</button>
+                </form>
+                <div class="secure-uplinks">
+                    <div class="uplink-title">// SECURE_EXTERNAL_UPLINKS</div>
+                    <div class="uplinks-grid">
+                        <a href="https://github.com/GioVaradashvili" target="_blank" class="uplink-card">
+                            <span class="uplink-icon">💻</span>
+                            <div class="uplink-info">
+                                <span class="uplink-name">GITHUB_NET</span>
+                                <span class="uplink-status">CORE_REPOS // CONNECTED</span>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.linkedin.com/in/giorgi-varadashvili-a172012b6/" target="_blank" class="uplink-card">
+                            <span class="uplink-icon">🔗</span>
+                            <div class="uplink-info">
+                                <span class="uplink-name">LINKEDIN_SECURE</span>
+                                <span class="uplink-status">PROFESSIONAL_NODE // READY</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.codewars.com/users/GioVaradashvili" target="_blank" class="uplink-card">
+                            <span class="uplink-icon">💬</span>
+                            <div class="uplink-info">
+                                <span class="uplink-name">CODEWARS_COMMS</span>
+                                <span class="uplink-status">ENCRYPTED_VOICE // ONLINE</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
